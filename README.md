@@ -34,7 +34,7 @@ Companion repos:
 - [marketo-naming-conventions](https://github.com/vadim-koenen/marketo-naming-conventions) — naming for scoring fields and campaigns.
 
 Field notes on lifecycle and scoring as one system:
-[vadim-koenen.github.io/marketo](https://vadim-koenen.github.io/marketo/)
+[vadimkoenen.com/lead-scoring-lifecycle-consultant](https://vadimkoenen.com/lead-scoring-lifecycle-consultant/)
 
 ## License
 
@@ -46,4 +46,4 @@ Maintained by **Vadim Koenen** — marketing automation, RevOps, and GTM systems
 
 - Website: https://vadimkoenen.com
 - LinkedIn: https://www.linkedin.com/in/vadim-koenen-mba/
-- Field notes & case studies: https://vadim-koenen.github.io/
+- Field notes & case studies: https://vadimkoenen.com/resources/
